@@ -8,3 +8,4 @@ data/raw/*.parquet
 outputs/*.png
 outputs/*.html
 .DS_Store
+.idea/

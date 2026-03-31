@@ -1,4 +1,4 @@
-import Path
+from pathlib import Path
 import pandas as pd
 import numpy as np
 
@@ -31,7 +31,7 @@ def clean_votes(col: pd.Series) -> pd.Series:
 
 
 def save_processed(df: pd.DataFrame, name: str, fmt: str = "parquet") -> Path:
-    from utils import DATA_PROCESSED
+    from . import DATA_PROCESSED
 
     DATA_PROCESSED.mkdir(parents=True, exist_ok=True)
     path = DATA_PROCESSED / f"{name}.{fmt}"
